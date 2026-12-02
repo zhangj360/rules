@@ -11,3 +11,12 @@ payload:
   - DOMAIN-SUFFIX,nvsgames.cn
   - DOMAIN-SUFFIX,taptap.com
   - DOMAIN-SUFFIX,toutiao.com
+  - DOMAIN,ad-sign.byteimg.com
+  - DOMAIN-SUFFIX,zijieapi.com
+  - DOMAIN,.ads-zijieapi.com
+  - DOMAIN,qznovelvod.com
+  - DOMAIN,bytead.com
+  - DOMAIN-SUFFIX,bytead.com
+*.misc-l*.
+*.reading-ad.
+*-ad-sign.
