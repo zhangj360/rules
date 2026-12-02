@@ -17,6 +17,6 @@ payload:
   - DOMAIN,qznovelvod.com
   - DOMAIN,bytead.com
   - DOMAIN-SUFFIX,bytead.com
-*.misc-l*.
-*.reading-ad.
-*-ad-sign.
+  - DOMAIN-KEYWORD,misc-l
+  - DOMAIN-KEYWORD,reading-ad
+  - DOMAIN-KEYWORD,-ad-sign
