@@ -1,16 +1,4 @@
 payload:
-  - DOMAIN,api.likee.video
-  - DOMAIN,support1.like.video
-  - DOMAIN,mbile.bigo.tv
-  - DOMAIN-SUFFIX,likee.video
-  - DOMAIN-SUFFIX,bigo.tv
-  - DOMAIN-SUFFIX,like.video
-  - DOMAIN-SUFFIX,app-analytics-services.com
-  - DOMAIN-SUFFIX,like-video.com
-  - DOMAIN-SUFFIX,giphy.com
-  - DOMAIN-SUFFIX,bigovideo.tv
-  - DOMAIN-SUFFIX,hzmk.site
-  - DOMAIN-SUFFIX,linhty.xyz
   - IP-CIDR,202.63.51.0/24,no-resolve
   - IP-CIDR,14.152.0.0/16,no-resolve
   - IP-CIDR,31.13.0.0/16,no-resolve
@@ -31,10 +19,6 @@ payload:
   - IP-CIDR,58.221.0.0/16,no-resolve
   - IP-CIDR,58.49.0.0/16,no-resolve
   - IP-CIDR,27.19.0.0/16,no-resolve
-  - DOMAIN,bstream.sgmbocast.com
-  - DOMAIN-SUFFIX,sgmbocast.com
-  - DOMAIN-SUFFIX,bigolive.tv
-  - DOMAIN-SUFFIX,bigolive.sg
   - IP-CIDR,164.90.0.0/16,no-resolve
   - IP-CIDR,103.139.0.0/16,no-resolve
   - IP-CIDR,202.168.0.0/16,no-resolve
@@ -43,30 +27,19 @@ payload:
   - IP-CIDR,58.217.0.0/16,no-resolve
   - IP-CIDR,116.132.0.0/16,no-resolve
   - IP-CIDR,36.155.0.0/16,no-resolve
-  - DOMAIN,esx.piojm.tech
-  - DOMAIN,conf.piojm.tech
-  - DOMAIN,static-web.piojm.tech
+  - DOMAIN-SUFFIX,likee.video
+  - DOMAIN-SUFFIX,bigo.tv
+  - DOMAIN-SUFFIX,like.video
+  - DOMAIN-SUFFIX,app-analytics-services.com
+  - DOMAIN-SUFFIX,like-video.com
+  - DOMAIN-SUFFIX,giphy.com
+  - DOMAIN-SUFFIX,bigovideo.tv
+  - DOMAIN-SUFFIX,hzmk.site
+  - DOMAIN-SUFFIX,linhty.xyz
+  - DOMAIN-SUFFIX,sgmbocast.com
+  - DOMAIN-SUFFIX,bigolive.tv
+  - DOMAIN-SUFFIX,bigolive.sg
   - DOMAIN-SUFFIX,piojm.tech
-  - DOMAIN,gdl.bigo.sg
-  - DOMAIN,okdeq-bh.tmdak.top
-  - DOMAIN,hotroom.live.bigo.sg
-  - DOMAIN,newlbs.live.bigo.sg
-  - DOMAIN,static-web.bigopay.sg
-  - DOMAIN,fbesx.bigo.sg
-  - DOMAIN,fs.calldev.bigo.sg
-  - DOMAIN,actan.owxd.xyz
-  - DOMAIN,giftesx.bigo.sg
-  - DOMAIN,image-pay.bdesk.tech
-  - DOMAIN,static-pay.bdesk.tech
-  - DOMAIN,esx.bigo.sg
-  - DOMAIN,static.f2ecdn.com
-  - DOMAIN,support0.dfaklj.tech
-  - DOMAIN,videosnap.esx.bigo.sg
-  - DOMAIN,frontmon-sysop.bigo.sg
-  - DOMAIN,static-fed.yqwsa.net
-  - DOMAIN,ta.ukyuh.tech
-  - DOMAIN,inapps.appsflyersdk.com
-  - DOMAIN,static-web.bigopay.sg
   - DOMAIN-SUFFIX,bigopay.sg
   - DOMAIN-SUFFIX,bigopay.tech
   - DOMAIN-SUFFIX,appsflyersdk.com
