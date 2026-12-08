@@ -2,6 +2,7 @@ payload:
   - DOMAIN-SUFFIX,mymeoo.cc
   - DOMAIN-KEYWORD,mymeoo
   - DOMAIN-KEYWORD,meoolive
+  - DOMAIN-KEYWORD,meoodata
   - DOMAIN-SUFFIX,dutils.com
   - DOMAIN-SUFFIX,meoo.live
   - DOMAIN-SUFFIX,meoolive.com
