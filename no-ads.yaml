@@ -1,13 +1,5 @@
 payload:
   - IP-CIDR,101.226.0.0/16,no-resolve
-  - IP-CIDR,113.133.0.0/16,no-resolve
-  - IP-CIDR,219.153.0.0/16,no-resolve
-  - IP-CIDR,123.182.0.0/16,no-resolve
-  - IP-CIDR,119.86.0.0/16,no-resolve
-  - IP-CIDR,111.124.0.0/16,no-resolve
-  - IP-CIDR,182.242.0.0/16,no-resolve
-  - IP-CIDR,182.140.0.0/16,no-resolve
-  - IP-CIDR,219.152.0.0/16,no-resolve
   - DOMAIN,oauth-login-drcn.platform.dbankcloud.com
   - DOMAIN,log5-applog-lf.fqnovel.com
   - DOMAIN-SUFFIX,amemv.com
