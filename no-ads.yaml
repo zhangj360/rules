@@ -5,6 +5,7 @@ payload:
   - IP-CIDR,123.182.0.0/16,no-resolve
   - IP-CIDR,119.86.0.0/16,no-resolve
   - IP-CIDR,111.124.0.0/16,no-resolve
+  - IP-CIDR,182.242.0.0/16,no-resolve
   - DOMAIN-SUFFIX,amemv.com
   - DOMAIN-SUFFIX,ecombdapi.com
   - DOMAIN-SUFFIX,ecombdpage.com
