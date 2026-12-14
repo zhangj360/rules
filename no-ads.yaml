@@ -8,6 +8,8 @@ payload:
   - IP-CIDR,182.242.0.0/16,no-resolve
   - IP-CIDR,182.140.0.0/16,no-resolve
   - IP-CIDR,219.152.0.0/16,no-resolve
+  - DOMAIN,oauth-login-drcn.platform.dbankcloud.com
+  - DOMAIN,log5-applog-lf.fqnovel.com
   - DOMAIN-SUFFIX,amemv.com
   - DOMAIN-SUFFIX,ecombdapi.com
   - DOMAIN-SUFFIX,ecombdpage.com
