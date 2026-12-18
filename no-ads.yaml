@@ -18,6 +18,7 @@ payload:
   - DOMAIN-KEYWORD,misc-l
   - DOMAIN-KEYWORD,reading-ad
   - DOMAIN-KEYWORD,-ad-sign
+  - DOMAIN-KEYWORD,applog
   - DOMAIN-KEYWORD,ads3
   - DOMAIN-KEYWORD,ads5
   - DOMAIN-KEYWORD,douyincdn
