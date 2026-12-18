@@ -185,6 +185,5 @@ payload:
   - DOMAIN-SUFFIX,zimuzu.tv
   - DOMAIN-SUFFIX,zoho.com
   - DOMAIN-SUFFIX,zyttbywy.xyz
-  - DOMAIN-SUFFIX,youdao.com
   - DOMAIN-SUFFIX,netease.com
   - IP-CIDR,198.18.0.0/16,no-resolve
