@@ -1,4 +1,4 @@
-payload:
+6payload:
   - DOMAIN-SUFFIX,fqnovelpic.com
   - DOMAIN-SUFFIX,qznovelvod.com
   - DOMAIN-SUFFIX,byteimg.com
@@ -187,5 +187,5 @@ payload:
   - DOMAIN-SUFFIX,zoho.com
   - DOMAIN-SUFFIX,zyttbywy.xyz
   - DOMAIN-SUFFIX,netease.com
-  - IP-CIDR,198.18.0.0/16,no-resolve
-  - IP-CIDR,116.0.0.0/24,no-resolve
+  - IP-CIDR,198.18.0.0/16
+  - IP-CIDR,116.0.0.0/24
