@@ -176,6 +176,7 @@ payload:
   - DOMAIN-SUFFIX,yhd.com
   - DOMAIN-SUFFIX,yihaodianimg.com
   - DOMAIN-SUFFIX,yinxiang.com
+  - DOMAIN-SUFFIX,ys7.com
   - DOMAIN-SUFFIX,ykimg.com
   - DOMAIN-SUFFIX,youdao.com
   - DOMAIN-SUFFIX,youku.com
@@ -187,3 +188,5 @@ payload:
   - DOMAIN-SUFFIX,zyttbywy.xyz
   - DOMAIN-SUFFIX,netease.com
   - IP-CIDR,198.18.0.0/16,no-resolve
+  - IP-CIDR,116.196.0.0/16,no-resolve
+  - IP-CIDR,116.198.0.0/16,no-resolve
