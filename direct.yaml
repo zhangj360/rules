@@ -188,5 +188,4 @@ payload:
   - DOMAIN-SUFFIX,zyttbywy.xyz
   - DOMAIN-SUFFIX,netease.com
   - IP-CIDR,198.18.0.0/16,no-resolve
-  - IP-CIDR,116.196.0.0/16,no-resolve
-  - IP-CIDR,116.198.0.0/16,no-resolve
+  - IP-CIDR,116.0.0.0/24,no-resolve
