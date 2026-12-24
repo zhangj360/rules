@@ -191,4 +191,5 @@ payload:
   - IP-CIDR,198.18.0.0/32,no-resolve
   - IP-CIDR,8.134.0.0/32,no-resolve
   - IP-CIDR,116.0.0.0/24,no-resolve
+  - IP-CIDR,36.0.0.0/24,no-resolve
   - IP-CIDR,221.236.0.0/16,no-resolve
