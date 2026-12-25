@@ -15,6 +15,7 @@ payload:
   - DOMAIN-SUFFIX,zijieapi.com
   - DOMAIN-SUFFIX,qznovelvod.com
   - DOMAIN-SUFFIX,bytead.com
+  - DOMAIN-SUFFIX,dbankcloud.cn
   - DOMAIN-KEYWORD,misc-l
   - DOMAIN-KEYWORD,reading-ad
   - DOMAIN-KEYWORD,-ad-sign
