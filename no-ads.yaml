@@ -39,9 +39,9 @@ payload:
   - DOMAIN-KEYWORD,securemetrics
   - DOMAIN-KEYWORD,adlog
   - DOMAIN-KEYWORD,adxlog
-  - DOMAIN-KEYWORD,,dsplog
-  - DOMAIN-KEYWORD,,st-ads-jssdk
-  - DOMAIN-KEYWORD,,tracking-adnet
+  - DOMAIN-KEYWORD,dsplog
+  - DOMAIN-KEYWORD,st-ads-jssdk
+  - DOMAIN-KEYWORD,tracking-adnet
   - DOMAIN,dm.wo.com.cn
   - DOMAIN,vhs.wwstat.com.ctdns.cn
   - DOMAIN-KEYWORD,metrics
