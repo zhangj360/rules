@@ -1,11 +1,6 @@
 payload:
 # > WeChat
-  - IP-CIDR,43.156.222.113/32,no-resolve
-  - IP-CIDR,43.156.222.152/32,no-resolve
-  - IP-CIDR,43.156.222.176/32,no-resolve
-  - IP-CIDR,43.156.222.205/32,no-resolve
-  - IP-CIDR,43.156.223.202/32,no-resolve
-  - IP-CIDR,43.156.255.184/32,no-resolve
+  - IP-CIDR,43.156.0.0/16,no-resolve
   - DOMAIN-SUFFIX,qlogo.cn
   - DOMAIN-SUFFIX,qpic.cn
   - DOMAIN-SUFFIX,servicewechat.com
